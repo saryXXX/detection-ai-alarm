@@ -1,0 +1,42 @@
+# ───────────────────────── Python ─────────────────────────
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+env/
+.env
+.pytest_cache/
+.ipynb_checkpoints/
+*.egg-info/
+
+# ─────────────────────── Weights & models ───────────────────────
+# Downloaded automatically by Ultralytics on first run
+*.pt
+*.pth
+*.onnx
+
+# ─────────────────────────── Data ───────────────────────────
+# Personal clips (faces, bedroom) stay local; labels.csv is versioned
+data/clips/**/*.mp4
+data/clips/**/*.avi
+data/sounds/*
+!data/sounds/.gitkeep
+!data/clips/dev/.gitkeep
+!data/clips/test/.gitkeep
+
+# ───────────────────── Outputs ─────────────────────
+output/*
+!output/.gitkeep
+*.log
+
+# ─────────────────────────── Misc ───────────────────────────
+*.bak
+*.tmp
+~$*
+.DS_Store
+Thumbs.db
+
+# ─────────────────────── IDE & assistants ───────────────────────
+.claude/
+.idea/
+.vscode/

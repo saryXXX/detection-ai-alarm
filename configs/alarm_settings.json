@@ -1,0 +1,45 @@
+{
+  "alarm_time": "14:46",
+  "weekdays": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "sound_path": "data/sounds\\Bad Times  Imael Angel - (Cover) \u0421\u0430\u0448\u0430 \u041a\u0432\u0430\u0448\u0435\u043d\u0430\u044f \u0438 \u0414\u0438\u0430\u043d\u0430 \u0410\u043d\u043a\u0443\u0434\u0438\u043d\u043e\u0432\u0430 \u2764\ufe0f - Masih Rostam.mp3",
+  "volume_ramp_s": 30.0,
+  "routine": [
+    {
+      "move": "custom_sit",
+      "target": 3.0
+    },
+    {
+      "move": "arms_up",
+      "target": 2.0
+    },
+    {
+      "move": "overhead_press",
+      "target": 3
+    },
+    {
+      "move": "side_bend",
+      "target": 2
+    },
+    {
+      "move": "side_bend",
+      "target": 2
+    }
+  ],
+  "shuffle_routine": false,
+  "strict_mode": false,
+  "absence_reset_s": 10.0,
+  "camera_index": 0,
+  "mirror": true,
+  "model": "yolo11n-pose.pt",
+  "imgsz": 640,
+  "open_browser_on_ring": true,
+  "feedback_sounds": false,
+  "low_light_boost": true,
+  "armed": true
+}

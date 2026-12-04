@@ -1,0 +1,9 @@
+ultralytics>=8.3.0     # YOLO11-Pose + ByteTrack
+lapx>=0.13.0           # ByteTrack assignment
+opencv-python>=4.8.0
+numpy
+pandas>=2.0.0
+streamlit>=1.45.0      # st.pills, width="stretch"
+torch>=2.0.0
+torchvision>=0.15.0
+pytest>=7.0

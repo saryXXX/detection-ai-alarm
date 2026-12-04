@@ -1,0 +1,131 @@
+{
+  "key": "custom_sit",
+  "name": "sit",
+  "kind": "hold",
+  "default_target": 3.0,
+  "instruction": "Do your 'sit' move like you taught me",
+  "weights": [
+    0.3,
+    1.0,
+    1.0,
+    1.0,
+    0.3,
+    0.3,
+    0.3,
+    0.3,
+    0.3,
+    0.3,
+    1.0,
+    1.0,
+    1.0
+  ],
+  "relevant": [
+    1,
+    2,
+    3,
+    10,
+    11,
+    12
+  ],
+  "relevant_names": [
+    "l_elbow->l_wrist",
+    "r_shoulder->r_elbow",
+    "r_elbow->r_wrist",
+    "nose~l_wrist",
+    "nose~r_wrist",
+    "l_wrist~r_wrist"
+  ],
+  "required_keypoints": [
+    "l_elbow",
+    "l_wrist",
+    "nose",
+    "r_elbow",
+    "r_shoulder",
+    "r_wrist"
+  ],
+  "full_body": false,
+  "templates": {
+    "ok": {
+      "t": [
+        [
+          0.6627,
+          -0.6365
+        ],
+        [
+          -0.8185,
+          -0.5712
+        ],
+        [
+          -0.7558,
+          -0.5481
+        ],
+        [
+          0.7715,
+          -0.6249
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          -0.103,
+          -0.9924
+        ],
+        [
+          0.1384,
+          -0.2139
+        ],
+        [
+          -0.1596,
+          -0.2194
+        ],
+        [
+          -0.298,
+          -0.0055
+        ]
+      ],
+      "p": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    }
+  },
+  "thresholds": {
+    "ok": 0.472277675538145
+  },
+  "sequence": [],
+  "stats": {
+    "spread": 0.26237648641008054,
+    "neutral_distance": 0.9762497045124465
+  },
+  "n_demo_frames": 67,
+  "created": "2026-11-26T14:44:47",
+  "format": 2
+}
